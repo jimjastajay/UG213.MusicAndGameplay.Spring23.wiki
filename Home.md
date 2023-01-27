@@ -1,1 +1,36 @@
-Welcome to the UG213.MusicAndGameplay.Spring23 wiki!
+# Homework Assignments
+
+## ASSIGNMENT 1 (Assigned January 27th) - CRITICAL PLAY
+
+### Prototyping
+
+Make groups (no more than 3 people per group) and choose a tool on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/)
+Create a hybrid digital/analog game using one or two of the tools on this page. Choose no more than two tools. The digital component can only be tools on the [Chrome Music Lab website](https://musiclab.chromeexperiments.com/)
+
+Prepare to submit the rules to the class and to playtest this game next week. 
+
+### Presentation Signups
+
+Choose a music game [(here's a list - please sign up on the tab that says "sign up sheet")](https://docs.google.com/spreadsheets/d/1jrs-j64IExLIgY9EwGUMVNtx5XeZGoXFid5T1DQGcQQ/edit?usp=sharing) and play it for at least 2-3 hours. Some are available in the library, check with Gwynna or a librarian for the best time to try it out. This can be done solo or in pairs
+
+Prepare a few slides on the game, including some representative gameplay footage. This could be your own capture or from Youtube.
+
+Graduate students - at least 2 slides should be a diagram of how gameplay and music are inter-connected.
+
+Plan your presentations to be between 5 and 10 min
+
+[Here's an example of a diagram for a rhythm game](https://docs.google.com/presentation/d/1Pl_uIhXVeKxc68j_StanUHqt6KlMPqjsIHFWX5RhWVQ/edit?usp=sharing)
+
+[The manual for electroplankton is full of sound toy diagrams](https://www.nintendo.com/consumer/gameslist/manuals/DS_Electroplankton.pdf)
+
+We're going to have 3 'show-and-tell' days, one for each broad category of music game:
+
+    Sound Toys: February 24th
+
+    Rhythm Games: March 31st
+
+    Synesthetic/Hybrid Games: April 28th
+
+So, for example, if you pick ElectroPlankton, a sound toy, you will need to present your slides on Monday, February 20th
+
+On these days we will use your critical play studies to examine how music can be informed by gameplay (and vice versa).
