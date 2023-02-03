@@ -9,6 +9,8 @@ Create a hybrid digital/analog game using one or two of the tools on this page. 
 
 Prepare to submit the rules to the class and to playtest this game next week. 
 
+Submit the rules [here](https://drive.google.com/drive/folders/1P7BQyLieV5v8r71HKbtBuKgccwLd8_dR?usp=share_link)
+
 ### Presentation Signups
 
 Choose a music game [(here's a list - please sign up on the tab that says "sign up sheet")](https://docs.google.com/spreadsheets/d/1jrs-j64IExLIgY9EwGUMVNtx5XeZGoXFid5T1DQGcQQ/edit?usp=sharing) and play it for at least 2-3 hours. Some are available in the library, check with a librarian for the best time to try it out. This can be done solo or in pairs
