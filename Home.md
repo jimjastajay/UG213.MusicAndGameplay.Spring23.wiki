@@ -1,5 +1,12 @@
 # Homework Assignments
 
+## ASSIGNMENT 2 - Sound Toy Prototype 1
+
+Working alone or in pairs, make a sound toy prototype. You can either make a mod of the example project or start from scratch.
+
+At the least, put your own sounds into the Sound Toy. Think about visual improvements / theming - this could be more abstract (like Panoramical) or more literal (like Biophilia). Maybe start with some new sounds, and see what kind of world they invoke.
+
+
 ## ASSIGNMENT 1 (Assigned January 27th) - CRITICAL PLAY
 
 ### Prototyping
