@@ -6,6 +6,8 @@ Working alone or in pairs, make a sound toy prototype. You can either make a mod
 
 At the least, put your own sounds into the Sound Toy. Think about visual improvements / theming - this could be more abstract (like Panoramical) or more literal (like Biophilia). Maybe start with some new sounds, and see what kind of world they invoke.
 
+You can submit your builds [HERE](https://drive.google.com/drive/folders/19HtTnM96Tu5cMGosjlNmoXPkgAp7Wltw?usp=share_link)
+
 
 ## ASSIGNMENT 1 (Assigned January 27th) - CRITICAL PLAY
 
