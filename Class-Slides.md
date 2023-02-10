@@ -1,2 +1,3 @@
-* [Week One Slides](#)
-* [Week Two Slides](#)
+[Week One Slides](#)
+
+[Week Two Slides](#)
