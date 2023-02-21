@@ -1,5 +1,13 @@
 # Homework Assignments
 
+## ASSIGNMENT 4 - Sound Toy Prototype 3
+
+Continue working on your sound toy. Use the feedback provided during class to move the sound toy further. Additionally, consider using some synthesis using the PX scripts provided.
+
+## ASSIGNMENT 3 - Sound Toy Prototype 2
+
+Continue working on your sound toy, but implement some rhythmic elements. Write your own script or use the Clock.cs script provided.
+
 ## ASSIGNMENT 2 - Sound Toy Prototype 1
 
 Working alone or in pairs, make a sound toy prototype. You can either make a mod of the example project or start from scratch.
