@@ -4,7 +4,7 @@
 
 Continue working on your sound toy. Use the feedback provided during class to move the sound toy further. Additionally, consider using some synthesis using the PX scripts provided. 
 
-Also create a simple sound toy manual for your sound toy. Use [Nintendo's Electroplankton as a guide](https://www.nintendo.com/consumer/gameslist/manuals/DS_Electroplankton.pdf)
+Also create a simple sound toy manual for your sound toy. Use [Nintendo's Electroplankton as a guide](https://www.nintendo.com/consumer/gameslist/manuals/DS_Electroplankton.pdf). Submit the files [HERE](https://drive.google.com/drive/folders/1qvpLfP3UcdHM2TkebRAiR8kXsppg4L9a?usp=share_link)
 
 ## ASSIGNMENT 3 - Sound Toy Prototype 2
 
