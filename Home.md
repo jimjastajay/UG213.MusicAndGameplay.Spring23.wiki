@@ -2,7 +2,9 @@
 
 ## ASSIGNMENT 4 - Sound Toy Prototype 3
 
-Continue working on your sound toy. Use the feedback provided during class to move the sound toy further. Additionally, consider using some synthesis using the PX scripts provided.
+Continue working on your sound toy. Use the feedback provided during class to move the sound toy further. Additionally, consider using some synthesis using the PX scripts provided. 
+
+Also create a simple sound toy manual for your sound toy. Use [Nintendo's Electroplankton as a guide](https://www.nintendo.com/consumer/gameslist/manuals/DS_Electroplankton.pdf)
 
 ## ASSIGNMENT 3 - Sound Toy Prototype 2
 
