@@ -4,12 +4,6 @@
 
 Due Friday, March 10th
 
-Either modify the existing rhythm game template in Wwise/Unity, or create your own prototype from scratch (you can use the clock script from the sound toy if you wish to work exclusively in Unity). 
-
-Rhythm Game Prototype 1
-
-(Due Monday, Mar 7 at 3 pm Eastern)
-
 Either modify the existing rhythm game template in Wwise/Unity, or create your own prototype from scratch (you can use the clock script from the sound toy if you wish to work exclusively in Unity). Try and aim for about 1 min of gameplay. Aim for something approachable, as if it were a first or second level, and try to abstract the rhythm of the music into something simple.
 
 ## ASSIGNMENT 4 - Sound Toy Prototype 3
