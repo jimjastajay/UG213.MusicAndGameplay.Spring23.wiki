@@ -1,5 +1,17 @@
 # Homework Assignments
 
+## ASSIGNMENT 6 - Music Box Art
+
+In pairs, compose music based off the boxart for a game. Create a musical loops around 20-30 seconds to accompany the box art and gameplay of your choosing from [this folder](https://drive.google.com/drive/folders/1lXV9XW_dVDtu4ZsEhJGDSIgDw3ybYCM7?usp=sharing).
+
+Submit your loop [HERE](https://drive.google.com/drive/folders/1oNCIqg2GUuZ3w6xxRXuGMKtk4iEz7qq9?usp=share_link). IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION. We're going to do that part in class.
+
+For the music loop, you can construct a loop by putting together individual chunks. You can find loop resources [here](https://drive.google.com/drive/u/1/folders/0B5Hp6XEIB3GiSURuMVhSNFgxT0U?resourcekey=0-RYfZdF69zz12Q3RQkp_Uzw). You can also compose your own music if you want! 
+
+Make sure that the track loops! This means that it should not sound like it ends. 
+
+Also, you should try and incorporate this into your Rhythm game!
+
 ## ASSIGNMENT 5 - Rhythm Game Prototype 1
 
 Due Friday, March 10th
