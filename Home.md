@@ -1,5 +1,9 @@
 # Homework Assignments
 
+## ASSIGNMENT 7 - Rhythm Game Prototype
+
+Share your rhythm game prototype. Be prepared to have your work playtested, and to playtest everyone else's work. No online submission is required, only in-class presentations and playtesting.
+
 ## ASSIGNMENT 6 - Music Box Art
 
 In pairs, compose music based off the boxart for a game. Create a musical loops around 20-30 seconds to accompany the box art and gameplay of your choosing from [this folder](https://drive.google.com/drive/folders/1lXV9XW_dVDtu4ZsEhJGDSIgDw3ybYCM7?usp=sharing).
